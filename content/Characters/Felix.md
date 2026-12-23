@@ -8,6 +8,7 @@ tags:
 
 
 
+
 Young boy found in [[St. Andral's Orphanage]] in [[Vallaki]]. 
 
-Had been controlled by a demon bound to a locket he had worn before being saved by [[content/Characters/Players/index|Short Supply]].
+Had been controlled by a demon bound to a locket he had worn before being saved by [[Characters/Players/index|Short Supply]].

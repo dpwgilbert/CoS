@@ -8,6 +8,7 @@ tags:
   - Category/Player
 socialImage: Assets/players/Kexik.jpg
 ---
+
 ![[Assets/players/Kexik.jpg|400]]
 
 # Description

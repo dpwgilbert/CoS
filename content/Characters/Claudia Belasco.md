@@ -8,8 +8,9 @@ tags:
 
 
 
+
 Headmistress of [[St. Andral's Orphanage]]. 
 
 Agrees to take in [[Ludo]], [[Characters/Myrtle|Myrtle]], and [[Characters/Freek|Freek]] - the children rescued from the [[Old Bonegrinder]] mill.
 
-After saving [[Characters/Felix|Felix]] from the demon that was terrorizing the orphanage, she offered [[content/Characters/Players/index|Short Supply]] a place to stay whenever required.
+After saving [[Characters/Felix|Felix]] from the demon that was terrorizing the orphanage, she offered [[Characters/Players/index|Short Supply]] a place to stay whenever required.
