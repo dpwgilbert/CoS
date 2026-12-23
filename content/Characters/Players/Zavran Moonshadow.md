@@ -8,6 +8,8 @@ created: 2026-05-29T08:51:02.065-04:00
 tags:
   - Category/Player
 socialImage: Assets/players/zavran.png
+Connected_Groups:
+  - FMPc
 ---
 
 ![[Assets/players/zavran.png|400]]

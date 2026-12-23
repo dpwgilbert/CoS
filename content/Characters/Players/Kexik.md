@@ -7,6 +7,8 @@ created: 2026-05-29T08:50:56.444-04:00
 tags:
   - Category/Player
 socialImage: Assets/players/Kexik.jpg
+Connected_Groups:
+  - FMPc
 ---
 
 ![[Assets/players/Kexik.jpg|400]]

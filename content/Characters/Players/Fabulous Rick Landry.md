@@ -8,6 +8,8 @@ created: 2026-05-22T09:55:52.186-04:00
 tags:
   - Category/Player
 socialImage: Assets/players/fabulousricklandry.png
+Connected_Groups:
+  - FMPc
 ---
 
 ![[Assets/players/Rick.png|400]]

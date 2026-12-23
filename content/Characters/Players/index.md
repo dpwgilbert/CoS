@@ -6,7 +6,6 @@ title: Short Supply
 created: 2026-12-03T03:19:13.155Z
 ---
 
-
 ```base
 properties:
   file.name:
@@ -39,24 +38,16 @@ views:
       - char_race
       - Class
       - Subclass
-      - Class
-      - Subclass
       - Resistances
-      - pasperc
-      - darkvision
       - pasperc
       - darkvision
       - char_phobia
     sort:
       - property: file.name
-      - property: file.name
         direction: ASC
     columnSize:
       file.name: 167
       note.Class: 93
-      note.Resistances: 137
-      note.pasperc: 203
-      note.darkvision: 168
       note.Resistances: 137
       note.pasperc: 203
       note.darkvision: 168

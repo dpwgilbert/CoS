@@ -110,7 +110,7 @@ plugins:
       mode: both
       variation: ttrpg-wotc
   - source: "@quartz-community/explicit-publish"
-    enabled: false
+    enabled: true
   - source: "@quartz-community/unlisted-pages"
     enabled: true
     options: {}

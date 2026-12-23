@@ -1,6 +1,6 @@
 ---
 publish: true
-title: Curse o Strahd Campaign Notes
+title: Curse of Strahd Campaign Notes
 created: 2026-12-03T03:19:13.219Z
 ---
 

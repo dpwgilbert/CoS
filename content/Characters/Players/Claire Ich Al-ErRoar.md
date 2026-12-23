@@ -8,6 +8,8 @@ created: 2026-05-22T09:55:45.055-04:00
 tags:
   - Category/Player
 socialImage: Claireballroom.png
+Connected_Groups:
+  - FMPc
 ---
 
 ![[Assets/players/ClaireBallgown.png|400]]
