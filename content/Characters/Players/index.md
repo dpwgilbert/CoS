@@ -5,6 +5,7 @@ aliases:
 title: Short Supply
 created: 2026-12-03T03:19:13.155Z
 ---
+
 ```base
 properties:
   file.name:
