@@ -1,10 +1,12 @@
 ---
+publish: true
 title: Fabulous Mystical Prophecies
 created: 2026-08-06T00:38:34.351Z
+modified: 2026-12-25T14:12:51.203Z
+published: 2026-12-25T14:12:51.203Z
 tags:
   - Category/Group
 socialImage: Template_Group_Placeholder.png
-draft: false
 MyContainer:
   - "[[Barovia|Barovia]]"
 MyCategory: Artisan Guild
@@ -21,7 +23,8 @@ primary_contact:
   - Fabulous Rick Landry
 permalink:
 ---
-![[content/Assets/fmplogo.png|400]]
+
+![[Assets/fmplogo.png|400]]
 
 
 # People
