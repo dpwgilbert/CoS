@@ -4,9 +4,12 @@ aliases:
   - Stella
 title: Stella Wachter
 created: 2026-12-20
+modified: 2026-12-23T13:25:31.123Z
+published: 2026-12-23T13:25:31.123Z
 tags:
   - NPC
 ---
+
 
 Daughter of [[Lady Fiona Wachter]] who is mentally unwell, and believes herself to be a cat.
 

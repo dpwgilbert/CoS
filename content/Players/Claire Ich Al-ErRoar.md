@@ -1,16 +1,31 @@
 ---
 publish: true
 aliases:
-  - Al
   - Claire
 title: Claire Ich Al-ErRoar
 created: 2026-05-22T09:55:45.055-04:00
+modified: 2026-12-25T14:07:30.920Z
+published: 2026-12-25T14:07:30.920Z
 tags:
-  - Category/Player
+  - Player
 socialImage: Claireballroom.png
 Connected_Groups:
   - FMPc
+pasperc: 17
+darkvision: 60
+Languages:
+  - Common
+  - Draconic
+  - Elvish
+Class:
+  - Cleric
+Subclass: Apocalypse Domain
+char_race: Tiefling
+Resistances:
+  - Necrotic
+char_phobia: Astraphobia (Thunderstorms)
 ---
+
 
 ![[Assets/players/ClaireBallgown.png|400]]
 
@@ -34,17 +49,3 @@ Claire cries out in joyous laughter, "Amazing!!! Do it again!" she says.
 **_"AS YOU WISH, MY CHILD!"_** A voice in the darkness replies. **_"DOOM SHALL FOREVER FOLLOW YOU."_**
 
 Claire has chosen to become a harbinger of the [Apocalypse](https://www.dndbeyond.com/classes/2190877-cleric#ApocalypseDomain)
-
-# Relationships
-
-## Allies
-
-- [[Fabulous Rick Landry]]
-- [[Kexik]]
-- [[Zavran Moonshadow]]
-- [[Jerry Rig]]
-- [[Specimen - 88]]
-
-## Enemies
-
-

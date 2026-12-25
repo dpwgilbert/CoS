@@ -1,14 +1,27 @@
 ---
 publish: true
 aliases:
-  - Paul
   - Jerry
 title: Jerry Rig
 created: 2026-08-06T00:32:46.327Z
+modified: 2026-12-25T14:07:23.552Z
+published: 2026-12-25T14:07:23.552Z
 tags:
-  - Category/Player
+  - Player
 socialImage: Assets/players/JerryRig.png
+pasperc: 11
+darkvision: 60
+Languages:
+  - Common
+  - Common Sign Language
+  - Gnomish
+char_race: Gnome
+Class:
+  - Artificer
+Subclass: Reanimator
+char_phobia: Acrophobia (Heights)
 ---
+
 
 ![[Assets/players/JerryRig.png|400]]
 
@@ -48,14 +61,3 @@ Jerry has chosen to become a [Reanimator](https://www.dndbeyond.com/classes/2656
 ## Companion
 
 - [[Greavard]]
-
-## Allies
-
-- [[Claire Ich Al-ErRoar]]
-- [[Fabulous Rick Landry]]
-- [[Kexik]]
-- [[Zavran Moonshadow]]
-- [[Specimen - 88]]
-
-## Enemies
-

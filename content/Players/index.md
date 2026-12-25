@@ -4,7 +4,10 @@ aliases:
   - Short Supply
 title: Short Supply
 created: 2026-12-03T03:19:13.155Z
+modified: 2026-12-25T13:41:14.289Z
+published: 2026-12-25T13:41:14.289Z
 ---
+
 
 ```base
 properties:
@@ -31,7 +34,7 @@ views:
     name: Table
     filters:
       and:
-        - file.tags.contains("Category/Player")
+        - file.tags.contains("Player")
         - Status != "Inactive"
     order:
       - file.name

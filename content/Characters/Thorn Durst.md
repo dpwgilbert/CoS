@@ -4,9 +4,12 @@ aliases:
   - Thorn
 title: Thornboldt (Thorn) Durst
 created: 2026-12-03T03:19:13.143Z
+modified: 2026-12-23T13:25:31.124Z
+published: 2026-12-23T13:25:31.124Z
 tags:
   - NPC
 ---
+
 
 
 

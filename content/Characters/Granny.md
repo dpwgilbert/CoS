@@ -4,9 +4,12 @@ aliases:
   - Granny
 title: Morgantha (Granny)
 created: 2026-12-03T03:19:13.137Z
+modified: 2026-12-23T13:25:31.102Z
+published: 2026-12-23T13:25:31.102Z
 tags:
   - NPC
 ---
+
 
 
 

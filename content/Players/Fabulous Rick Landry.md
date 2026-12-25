@@ -1,16 +1,30 @@
 ---
 publish: true
 aliases:
-  - MGG
   - Rick
 title: Fabulous Rick Landry
 created: 2026-05-22T09:55:52.186-04:00
+modified: 2026-12-25T14:07:28.032Z
+published: 2026-12-25T14:07:28.032Z
 tags:
-  - Category/Player
+  - Player
 socialImage: Assets/players/fabulousricklandry.png
 Connected_Groups:
   - FMPc
+pasperc: 17
+darkvision: 60
+Languages:
+  - Common
+  - Dwarvish
+  - Elvish
+char_race: Gnome
+Class:
+  - Bard
+Subclass: College of Mercantile
+char_phobia: Mysophobia (Dirt/Germs)
+Resistances:
 ---
+
 
 ![[Assets/players/Rick.png|400]]
 
@@ -37,17 +51,3 @@ If the multiverse was going to try to kill "Fabulous" Rick Landry, it was going 
 He leaned back, resting his boots on an empty chair, a slow, dazzling smirk returning to his face. Songs of grand heroics were fine for romantic fools, but true power? True power lay in supply chains, contracts, valuation, and knowing precisely what a man—or a dark lord—would pay to get what they wanted. He wouldn't just be a bard strumming tunes for copper; he would master the [School of Mercantile](https://www.dndbeyond.com/classes/1-bard#CollegeofMercantile). He would trade in favors, leverage, fine goods, and ironclad bargains.  
 
 "Jerry," Rick said, sliding the silver coin across the table toward the artificer. "Find out what metal that ghost’s pocket watch was made of. If we’re going back into the dark, darling, we’re at least making a profit."
-
-# Relationships
-
-## Allies
-
-- [[Claire Ich Al-ErRoar]]
-- [[Kexik]]
-- [[Zavran Moonshadow]]
-- [[Jerry Rig]]
-- [[Specimen - 88]]
-
-## Enemies
-
-

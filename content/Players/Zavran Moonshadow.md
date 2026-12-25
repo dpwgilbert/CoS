@@ -1,16 +1,31 @@
 ---
 publish: true
 aliases:
-  - Dave
   - Zavran
 title: Zavran Moonshadow
 created: 2026-05-29T08:51:02.065-04:00
+modified: 2026-12-25T14:07:09.007Z
+published: 2026-12-25T14:07:09.007Z
 tags:
-  - Category/Player
+  - Player
 socialImage: Assets/players/zavran.png
 Connected_Groups:
   - FMPc
+pasperc: 14
+darkvision: 60
+Languages:
+  - Common
+  - Draconic
+  - Gnomish
+char_race: Rimekin
+Class:
+  - Wizard
+char_phobia: Aphenphosmphobia (Being Touched)
+Resistances:
+  - Cold
+Subclass: Origami Mage
 ---
+
 
 ![[Assets/players/zavran.png|400]]
 
@@ -51,14 +66,3 @@ Zavran pulled his cowl low over his face, shading his eyes in deep, dramatic sha
 "The night is young," Zavran muttered, his voice a gravelly whisper to the dark room. "And this city... needs a hero."
 
 Zavran has chosen to become an [Origami Mage](https://www.dndbeyond.com/sources/dnd/ottg/player-options#WizardOrigamiMage)
-
-# Relationships
-
-## Allies
-- [[Claire Ich Al-ErRoar]]
-- [[Fabulous Rick Landry]]
-- [[Kexik]]
-
-## Enemies
-
-

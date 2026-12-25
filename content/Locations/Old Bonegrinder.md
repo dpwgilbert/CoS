@@ -4,9 +4,12 @@ aliases:
   - old mill
 title: Old Bonegrinder
 created: 2026-12-03T03:19:13.147Z
+modified: 2026-12-23T13:25:31.129Z
+published: 2026-12-23T13:25:31.129Z
 tags:
   - Place
 ---
+
 
 
 
