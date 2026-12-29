@@ -4,8 +4,8 @@ aliases:
   - Jerry
 title: Jerry Rig
 created: 2026-08-06T00:32:46.327Z
-modified: 2026-12-25T14:15:19.951Z
-published: 2026-12-25T14:15:19.951Z
+modified: 2026-12-29T16:26:10.849Z
+published: 2026-12-29T16:26:10.849Z
 tags:
   - Player
 socialImage: Assets/players/JerryRig.png
@@ -61,3 +61,12 @@ Jerry has chosen to become a [Reanimator](https://www.dndbeyond.com/classes/2656
 ## Companion
 
 - [[Greavard]]
+
+## Allies
+
+- [[Ireena Kolyana]]
+
+## Enemies
+
+- [[Strahd Von Zarovich]]
+- [[Ernst Larnak]]

@@ -4,8 +4,8 @@ aliases:
   - Zavran
 title: Zavran Moonshadow
 created: 2026-05-29T08:51:02.065-04:00
-modified: 2026-12-25T14:07:09.007Z
-published: 2026-12-25T14:07:09.007Z
+modified: 2026-12-29T16:25:45.306Z
+published: 2026-12-29T16:25:45.306Z
 tags:
   - Player
 socialImage: Assets/players/zavran.png
@@ -66,3 +66,14 @@ Zavran pulled his cowl low over his face, shading his eyes in deep, dramatic sha
 "The night is young," Zavran muttered, his voice a gravelly whisper to the dark room. "And this city... needs a hero."
 
 Zavran has chosen to become an [Origami Mage](https://www.dndbeyond.com/sources/dnd/ottg/player-options#WizardOrigamiMage)
+
+# Relationships
+
+## Allies
+
+- [[Ireena Kolyana]]
+
+## Enemies
+
+- [[Strahd Von Zarovich]]
+- [[Ernst Larnak]]

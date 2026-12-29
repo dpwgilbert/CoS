@@ -4,8 +4,8 @@ aliases:
   - Claire
 title: Claire Ich Al-ErRoar
 created: 2026-05-22T09:55:45.055-04:00
-modified: 2026-12-25T14:07:30.920Z
-published: 2026-12-25T14:07:30.920Z
+modified: 2026-12-29T16:26:23.225Z
+published: 2026-12-29T16:26:23.225Z
 tags:
   - Player
 socialImage: Claireballroom.png
@@ -49,3 +49,14 @@ Claire cries out in joyous laughter, "Amazing!!! Do it again!" she says.
 **_"AS YOU WISH, MY CHILD!"_** A voice in the darkness replies. **_"DOOM SHALL FOREVER FOLLOW YOU."_**
 
 Claire has chosen to become a harbinger of the [Apocalypse](https://www.dndbeyond.com/classes/2190877-cleric#ApocalypseDomain)
+
+# Relationships
+
+## Allies
+
+- [[Ireena Kolyana]]
+
+## Enemies
+
+- [[Strahd Von Zarovich]]
+- [[Ernst Larnak]]
